@@ -12,4 +12,4 @@ Hands-on automation workflows built during the **NxtWave Model Context Protocol 
 * **AI & Context Layer:** Model Context Protocol (MCP), Cursor IDE
 * **Workflow Orchestration:** Pipedream
 * **Connected Services:** Gmail API, LinkedIn API
-*
+
